@@ -1,23 +1,30 @@
 import {
   ArrowUpRight,
   Check,
-  ExternalLink,
-  Github,
   Mail,
   MoveDown,
   Terminal,
 } from "lucide-react";
 import { ArchitectureDiagram } from "@/components/architecture-diagram";
-import { BrowserPreview } from "@/components/browser-preview";
 import { Nav } from "@/components/nav";
+import { ProjectPreview } from "@/components/project-preview";
 import { Reveal } from "@/components/reveal";
 import { SectionLabel } from "@/components/section-label";
 
 const projectFacts = [
-  { label: "Client industry", value: "Real estate — sales, lettings and property management" },
-  { label: "Project type", value: "Client website, CMS architecture, API integration" },
+  {
+    label: "Client industry",
+    value: "Real estate — sales, lettings and property management",
+  },
+  {
+    label: "Project type",
+    value: "Client website, CMS architecture, API integration",
+  },
   { label: "Role", value: "Website Developer" },
-  { label: "Technology", value: "Framer, Node.js, JavaScript, GraphQL, OAuth, Vercel" },
+  {
+    label: "Technology",
+    value: "Framer, Node.js, JavaScript, GraphQL, OAuth, Vercel",
+  },
   { label: "Status", value: "Live" },
 ];
 
@@ -68,33 +75,51 @@ const techGroups = [
   },
   {
     title: "Backend & API integration",
-    items: ["Node.js", "JavaScript", "Axios", "GraphQL", "OAuth", "EverReal API", "Framer API"],
+    items: [
+      "Node.js",
+      "JavaScript",
+      "Axios",
+      "GraphQL",
+      "OAuth",
+      "EverReal API",
+      "Framer API",
+    ],
   },
   {
     title: "Automation & infrastructure",
-    items: ["Vercel", "Serverless functions", "cron-job.org", "Scheduled synchronisation"],
+    items: [
+      "Vercel",
+      "Serverless functions",
+      "cron-job.org",
+      "Scheduled synchronisation",
+    ],
   },
 ];
 
 export default function Home() {
   return (
-    <main id="top">
+    <main id="main">
       <Nav />
 
       {/* ————————————————————————————————
           HERO
       ———————————————————————————————— */}
       <section className="relative overflow-hidden border-b border-line">
-        <div className="pointer-events-none absolute inset-0 grid-texture opacity-40" aria-hidden="true" />
-        <div className="container-page relative pb-16 pt-16 sm:pb-20 sm:pt-20 lg:pb-24 lg:pt-24">
+        <div
+          className="pointer-events-none absolute inset-0 grid-texture opacity-40"
+          aria-hidden="true"
+        />
+        <div className="container-page relative pb-14 pt-14 sm:pb-20 sm:pt-20 lg:pb-24 lg:pt-24">
           <div className="grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
-            <div>
+            <div className="min-w-0">
               <Reveal>
-                <SectionLabel>Selected project / Technical case study</SectionLabel>
+                <SectionLabel>
+                  Selected project / Technical case study
+                </SectionLabel>
               </Reveal>
 
               <Reveal delay={80}>
-                <h1 className="mt-6 text-balance font-serif text-5xl leading-[0.95] tracking-tightest text-text sm:text-6xl lg:text-7xl">
+                <h1 className="mt-7 text-balance font-serif text-[2.75rem] leading-[0.98] tracking-tightest text-text sm:text-6xl lg:text-7xl">
                   Borgmann
                   <span className="text-brass"> | </span>
                   Frank
@@ -112,7 +137,7 @@ export default function Home() {
               </Reveal>
 
               <Reveal delay={200}>
-                <p className="mt-5 max-w-xl text-sm leading-relaxed text-muted sm:text-base">
+                <p className="mt-5 max-w-xl text-[15px] leading-[1.7] text-muted sm:text-base">
                   I built the Borgmann | Frank website in Framer — its
                   frontend, responsive layouts, property presentation and CMS
                   structure — and developed the backend service that connects
@@ -124,42 +149,42 @@ export default function Home() {
               </Reveal>
 
               <Reveal delay={260}>
-                <div className="mt-8 flex flex-wrap items-center gap-4">
+                <div className="mt-9 flex flex-wrap items-center gap-3">
                   <a
                     href="https://borgmannfrank-immobilien.de/"
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-2 rounded-full bg-brass px-5 py-2.5 text-sm font-medium text-ink transition-colors hover:bg-[#d4b88d]"
+                    className="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-brass px-5 text-sm font-medium text-ink transition-colors hover:bg-[#d4b88d]"
                   >
                     Visit live website
-                    <ArrowUpRight className="h-4 w-4" />
+                    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </a>
                   <a
                     href="#engineering"
-                    className="inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-text"
+                    className="inline-flex h-11 items-center justify-center gap-2 rounded-full border border-line px-5 text-sm text-muted transition-colors hover:border-brass/40 hover:text-text"
                   >
                     Read the engineering
-                    <MoveDown className="h-4 w-4" />
+                    <MoveDown className="h-4 w-4" aria-hidden="true" />
                   </a>
                 </div>
               </Reveal>
 
               <Reveal delay={320}>
-                <dl className="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-line pt-5">
+                <dl className="mt-10 grid max-w-lg grid-cols-3 gap-3 border-t border-line pt-5 sm:gap-4">
                   <div>
-                    <dt className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted/60">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted sm:text-[11px]">
                       Role
                     </dt>
                     <dd className="mt-1 text-sm text-text">Website Developer</dd>
                   </div>
                   <div>
-                    <dt className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted/60">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted sm:text-[11px]">
                       Status
                     </dt>
                     <dd className="mt-1 text-sm text-text">Live</dd>
                   </div>
                   <div>
-                    <dt className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted/60">
+                    <dt className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted sm:text-[11px]">
                       Location
                     </dt>
                     <dd className="mt-1 text-sm text-text">Germany</dd>
@@ -168,8 +193,8 @@ export default function Home() {
               </Reveal>
             </div>
 
-            <Reveal delay={180} className="lg:pl-4">
-              <BrowserPreview />
+            <Reveal delay={180} className="min-w-0 lg:pl-4">
+              <ProjectPreview />
             </Reveal>
           </div>
         </div>
@@ -187,7 +212,8 @@ export default function Home() {
           <div className="mt-8 grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
             <Reveal>
               <h2 className="text-balance font-serif text-3xl leading-tight tracking-tight text-text sm:text-4xl">
-                A live real-estate website with a CMS and a backend integration.
+                A live real-estate website with a CMS and a backend
+                integration.
               </h2>
             </Reveal>
 
@@ -198,7 +224,7 @@ export default function Home() {
                     key={fact.label}
                     className="grid gap-1 py-4 sm:grid-cols-[180px_1fr] sm:gap-6"
                   >
-                    <dt className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted/70">
+                    <dt className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
                       {fact.label}
                     </dt>
                     <dd className="text-sm leading-relaxed text-text">
@@ -247,7 +273,10 @@ export default function Home() {
                       <h3 className="text-sm font-medium text-text">
                         {feature.title}
                       </h3>
-                      <span className="font-mono text-[10px] text-muted/50">
+                      <span
+                        className="font-mono text-[10px] text-brass"
+                        aria-hidden="true"
+                      >
                         0{i + 1}
                       </span>
                     </div>
@@ -293,7 +322,10 @@ export default function Home() {
               <div className="overflow-hidden rounded-xl border border-line bg-surface">
                 <div className="flex items-center justify-between border-b border-line px-5 py-3.5">
                   <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
-                    <Terminal className="h-3.5 w-3.5 text-brass" />
+                    <Terminal
+                      className="h-3.5 w-3.5 text-brass"
+                      aria-hidden="true"
+                    />
                     Synchronisation workflow
                   </div>
                   <span className="rounded border border-brass/30 bg-brass/10 px-2 py-0.5 font-mono text-[9px] uppercase tracking-wider text-brass">
@@ -306,7 +338,10 @@ export default function Home() {
                       key={step}
                       className="flex items-start gap-4 px-5 py-3.5 text-sm text-muted"
                     >
-                      <span className="mt-0.5 w-5 shrink-0 font-mono text-[10px] text-brass/80">
+                      <span
+                        className="mt-0.5 w-5 shrink-0 font-mono text-[10px] text-brass"
+                        aria-hidden="true"
+                      >
                         {String(i + 1).padStart(2, "0")}
                       </span>
                       <span>{step}</span>
@@ -314,7 +349,7 @@ export default function Home() {
                   ))}
                 </ol>
                 <div className="border-t border-line bg-ink/40 px-5 py-3">
-                  <p className="font-mono text-[10px] leading-relaxed text-muted/60">
+                  <p className="font-mono text-[10px] leading-relaxed text-muted">
                     The service runs outside Framer. It is a deployed backend
                     application, not an in-editor plugin.
                   </p>
@@ -407,7 +442,7 @@ export default function Home() {
             <Reveal delay={100}>
               <div className="space-y-3">
                 <div className="rounded-xl border border-line bg-surface p-5">
-                  <div className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted/60">
+                  <div className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
                     API response (simplified)
                   </div>
                   <pre className="mt-3 overflow-x-auto rounded-lg border border-line/70 bg-ink/70 p-4 font-mono text-[11px] leading-relaxed text-muted">
@@ -419,7 +454,10 @@ export default function Home() {
                 </div>
 
                 <div className="flex justify-center">
-                  <MoveDown className="h-4 w-4 text-brass" />
+                  <MoveDown
+                    className="h-4 w-4 text-brass"
+                    aria-hidden="true"
+                  />
                 </div>
 
                 <div className="rounded-xl border border-brass/30 bg-brass/[0.05] p-5">
@@ -436,7 +474,7 @@ export default function Home() {
                   </div>
                 </div>
 
-                <p className="pt-1 text-center font-mono text-[9px] uppercase tracking-[0.16em] text-muted/40">
+                <p className="pt-1 text-center font-mono text-[9px] uppercase tracking-[0.16em] text-muted">
                   Simplified illustration
                 </p>
               </div>
@@ -478,7 +516,10 @@ export default function Home() {
                   <div className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
                     Runtime
                   </div>
-                  <span className="h-2 w-2 rounded-full bg-emerald-400/80" />
+                  <span
+                    className="h-2 w-2 rounded-full bg-emerald-400/80"
+                    aria-hidden="true"
+                  />
                 </div>
                 <div className="divide-y divide-line/80">
                   <div className="flex items-center justify-between px-5 py-4">
@@ -487,16 +528,23 @@ export default function Home() {
                   </div>
                   <div className="flex items-center justify-between px-5 py-4">
                     <span className="text-sm text-muted">Execution</span>
-                    <span className="font-mono text-xs text-text">cron-job.org</span>
+                    <span className="font-mono text-xs text-text">
+                      cron-job.org
+                    </span>
                   </div>
                   <div className="flex items-center justify-between px-5 py-4">
                     <span className="text-sm text-muted">Service</span>
-                    <span className="font-mono text-xs text-text">Node.js synchronisation</span>
+                    <span className="font-mono text-xs text-text">
+                      Node.js synchronisation
+                    </span>
                   </div>
                   <div className="flex items-center justify-between px-5 py-4">
                     <span className="text-sm text-muted">Status</span>
                     <span className="inline-flex items-center gap-1.5 font-mono text-xs text-emerald-400/90">
-                      <span className="h-1.5 w-1.5 rounded-full bg-emerald-400/80" />
+                      <span
+                        className="h-1.5 w-1.5 rounded-full bg-emerald-400/80"
+                        aria-hidden="true"
+                      />
                       Operational
                     </span>
                   </div>
@@ -513,7 +561,9 @@ export default function Home() {
       <section className="section-pad border-b border-line">
         <div className="container-page">
           <Reveal>
-            <SectionLabel>Production improvements &amp; technical maintenance</SectionLabel>
+            <SectionLabel>
+              Production improvements &amp; technical maintenance
+            </SectionLabel>
           </Reveal>
 
           <div className="mt-8 grid gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
@@ -536,7 +586,10 @@ export default function Home() {
                     key={item}
                     className="flex items-start gap-2.5 rounded-lg border border-line/80 bg-surface px-3.5 py-3"
                   >
-                    <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-brass/80" />
+                    <Check
+                      className="mt-0.5 h-3.5 w-3.5 shrink-0 text-brass"
+                      aria-hidden="true"
+                    />
                     <span className="text-[13px] leading-relaxed text-muted">
                       {item}
                     </span>
@@ -599,50 +652,30 @@ export default function Home() {
                 CMS development, API integrations and backend automation.
               </p>
 
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <div className="mt-8">
                 <a
                   href="mailto:oyinlolaafolabi10@gmail.com"
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-brass px-6 py-3 text-sm font-medium text-ink transition-colors hover:bg-[#d4b88d]"
                 >
-                  <Mail className="h-4 w-4" />
+                  <Mail className="h-4 w-4" aria-hidden="true" />
                   oyinlolaafolabi10@gmail.com
-                </a>
-                <a
-                  href="https://github.com/Sreds64e3/oyinlola-afolabi.git"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-full border border-line bg-ink px-6 py-3 text-sm text-muted transition-colors hover:border-brass/40 hover:text-brass"
-                >
-                  <Github className="h-4 w-4" />
-                  GitHub
-                  <ExternalLink className="h-3.5 w-3.5" />
                 </a>
               </div>
             </div>
           </Reveal>
 
-          <footer className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-line pt-6 text-xs text-muted/60 sm:flex-row sm:items-center">
+          <footer className="mt-10 flex flex-col items-start justify-between gap-3 border-t border-line pt-6 text-xs text-muted sm:flex-row sm:items-center">
             <div className="font-mono uppercase tracking-[0.16em]">
               Papson Builds — Website Developer
             </div>
-            <div className="flex gap-5">
-              <a
-                href="https://borgmannfrank-immobilien.de/"
-                target="_blank"
-                rel="noreferrer"
-                className="transition-colors hover:text-muted"
-              >
-                Client website
-              </a>
-              <a
-                href="https://github.com/Sreds64e3/oyinlola-afolabi.git"
-                target="_blank"
-                rel="noreferrer"
-                className="transition-colors hover:text-muted"
-              >
-                GitHub
-              </a>
-            </div>
+            <a
+              href="https://borgmannfrank-immobilien.de/"
+              target="_blank"
+              rel="noreferrer"
+              className="transition-colors hover:text-text"
+            >
+              Client website
+            </a>
           </footer>
         </div>
       </section>

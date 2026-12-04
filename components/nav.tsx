@@ -1,19 +1,22 @@
 import { ArrowUpRight, Mail } from "lucide-react";
+import { Logo } from "./logo";
 
 export function Nav() {
   return (
     <header className="border-b border-line/80">
       <div className="container-page flex h-16 items-center justify-between">
-        <a href="#top" className="group flex items-center gap-2.5">
-          <span className="flex h-7 w-7 items-center justify-center rounded-full border border-brass/40 bg-brass/10 font-mono text-[10px] text-brass">
-            PB
-          </span>
-          <span className="text-sm font-semibold tracking-tight">
-            Papson Builds
-          </span>
+        <a
+          href="#main"
+          aria-label="Papson Builds — back to top"
+          className="rounded-sm"
+        >
+          <Logo />
         </a>
 
-        <nav className="hidden items-center gap-8 text-xs text-muted md:flex" aria-label="Primary">
+        <nav
+          className="hidden items-center gap-8 text-[13px] text-muted md:flex"
+          aria-label="Primary"
+        >
           <a href="#work" className="transition-colors hover:text-text">
             Case study
           </a>
@@ -29,12 +32,13 @@ export function Nav() {
         </nav>
 
         <a
-          href="mailto:oyinlolaafolabi10@gmail.com"
+          href="mailto:papsondevfix@gmail.com"
+          aria-label="Email Papson Builds"
           className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3.5 py-2 text-xs text-muted transition-colors hover:border-brass/40 hover:text-brass"
         >
-          <Mail className="h-3.5 w-3.5" />
+          <Mail className="h-3.5 w-3.5" aria-hidden="true" />
           <span className="hidden sm:inline">Email</span>
-          <ArrowUpRight className="h-3 w-3" />
+          <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
         </a>
       </div>
     </header>

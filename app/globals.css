@@ -56,7 +56,6 @@ body {
   }
 }
 
-/* Subtle grid texture for dark surfaces */
 .grid-texture {
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
@@ -64,9 +63,48 @@ body {
   background-size: 48px 48px;
 }
 
-/* Focus ring */
-a:focus-visible,
-button:focus-visible {
-  outline: 2px solid var(--brass);
+/* Visible, high-contrast keyboard focus */
+:where(a, button, summary, [tabindex]):focus-visible {
+  outline: 2px solid #e2c79b;
   outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Skip link */
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  transform: translateY(-160%);
+  border-radius: 0.375rem;
+  background: var(--brass);
+  color: #0a0b0d;
+  padding: 0.65rem 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: transform 150ms ease;
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* Anchor offset for section links */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

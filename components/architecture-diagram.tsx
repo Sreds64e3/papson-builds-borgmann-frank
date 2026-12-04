@@ -14,9 +14,7 @@ function DiagramNode({
   return (
     <div
       className={`rounded-xl border p-4 sm:p-5 ${
-        accent
-          ? "border-brass/40 bg-brass/[0.06]"
-          : "border-line bg-surface"
+        accent ? "border-brass/40 bg-brass/[0.06]" : "border-line bg-surface"
       }`}
     >
       <div className="flex items-start justify-between gap-4">
@@ -51,7 +49,7 @@ function Connector({ label }: { label: string }) {
   return (
     <div className="flex items-center gap-3 py-1 pl-5 sm:pl-6">
       <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-line bg-ink">
-        <ArrowDown className="h-3.5 w-3.5 text-brass" />
+        <ArrowDown className="h-3.5 w-3.5 text-brass" aria-hidden="true" />
       </div>
       <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
         {label}
@@ -73,13 +71,11 @@ function InfraCard({
     <div className="rounded-xl border border-line bg-surface p-4">
       <div className="flex items-center gap-2.5">
         <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-line bg-ink">
-          <Icon className="h-4 w-4 text-brass" />
+          <Icon className="h-4 w-4 text-brass" aria-hidden="true" />
         </span>
         <div className="text-sm font-medium">{title}</div>
       </div>
-      <p className="mt-2.5 text-xs leading-relaxed text-muted">
-        {description}
-      </p>
+      <p className="mt-2.5 text-xs leading-relaxed text-muted">{description}</p>
     </div>
   );
 }
@@ -87,7 +83,6 @@ function InfraCard({
 export function ArchitectureDiagram() {
   return (
     <div className="grid gap-6 lg:grid-cols-[1fr_280px]">
-      {/* Main data flow */}
       <div>
         <DiagramNode
           title="EverReal"
@@ -115,9 +110,8 @@ export function ArchitectureDiagram() {
         />
       </div>
 
-      {/* Infrastructure */}
       <aside className="flex flex-col gap-3">
-        <div className="mb-1 font-mono text-[10px] uppercase tracking-[0.18em] text-muted/60">
+        <div className="mb-1 font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
           Hosting &amp; scheduling
         </div>
         <InfraCard
@@ -131,7 +125,7 @@ export function ArchitectureDiagram() {
           description="Scheduled execution of the synchronisation endpoint."
         />
         <div className="mt-1 flex items-start gap-2 rounded-lg border border-dashed border-line/80 p-3">
-          <Server className="mt-0.5 h-3.5 w-3.5 shrink-0 text-muted" />
+          <Server className="mt-0.5 h-3.5 w-3.5 shrink-0 text-muted" aria-hidden="true" />
           <p className="text-[11px] leading-relaxed text-muted">
             The backend runs independently of the Framer website. It is a
             deployed service, not an in-editor plugin.

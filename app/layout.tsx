@@ -28,16 +28,14 @@ export const metadata: Metadata = {
     "Technical case study: website development in Framer, CMS architecture and a custom Node.js integration connecting EverReal to the Borgmann | Frank Immobilien website.",
   metadataBase: new URL("https://papsonbuilds.dev"),
   openGraph: {
-    title:
-      "Borgmann | Frank Immobilien — Website, CMS & EverReal Integration",
+    title: "Borgmann | Frank Immobilien — Website, CMS & EverReal Integration",
     description:
       "Website development, CMS architecture and a custom Node.js backend connecting EverReal to a public real-estate website.",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
-    title:
-      "Borgmann | Frank Immobilien — Website, CMS & EverReal Integration",
+    title: "Borgmann | Frank Immobilien — Website, CMS & EverReal Integration",
     description:
       "Website development, CMS architecture and a custom Node.js backend connecting EverReal to a public real-estate website.",
   },
@@ -53,8 +51,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${instrument.variable} ${jetbrains.variable}`}>
-      <body className="font-sans bg-ink text-text antialiased">{children}</body>
+    <html
+      lang="en"
+      className={`${inter.variable} ${instrument.variable} ${jetbrains.variable}`}
+    >
+      <body className="font-sans bg-ink text-text antialiased">
+        <a href="#main" className="skip-link">
+          Skip to main content
+        </a>
+        {children}
+      </body>
     </html>
   );
 }

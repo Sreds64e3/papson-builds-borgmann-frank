@@ -2,17 +2,15 @@ export function BrowserPreview() {
   return (
     <div className="relative">
       <div className="overflow-hidden rounded-xl border border-line bg-[#0d0f12] shadow-2xl shadow-black/50">
-        {/* Browser chrome */}
         <div className="flex items-center gap-2 border-b border-line/80 px-4 py-3">
           <span className="h-2.5 w-2.5 rounded-full bg-[#3a3d42]" />
           <span className="h-2.5 w-2.5 rounded-full bg-[#3a3d42]" />
           <span className="h-2.5 w-2.5 rounded-full bg-[#3a3d42]" />
-          <div className="ml-3 flex-1 truncate rounded-md border border-line/70 bg-ink/60 px-3 py-1 font-mono text-[10px] text-muted/70">
+          <div className="ml-3 flex-1 truncate rounded-md border border-line/70 bg-ink/60 px-3 py-1 font-mono text-[10px] text-muted">
             borgmannfrank-immobilien.de
           </div>
         </div>
 
-        {/* Mini site */}
         <div className="p-4 sm:p-6">
           <div className="flex items-center justify-between">
             <div className="font-serif text-sm tracking-tight text-text">
@@ -74,7 +72,7 @@ export function BrowserPreview() {
           </div>
 
           <div className="mt-5 flex items-center justify-between border-t border-line/60 pt-3">
-            <div className="font-mono text-[9px] text-muted/60">
+            <div className="font-mono text-[9px] text-muted">
               CMS-driven property listings
             </div>
             <div className="flex gap-1">
@@ -86,7 +84,7 @@ export function BrowserPreview() {
         </div>
       </div>
 
-      <p className="mt-3 text-center font-mono text-[10px] uppercase tracking-[0.18em] text-muted/50">
+      <p className="mt-3 text-center font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
         Illustrative interface preview — not a screenshot
       </p>
     </div>
