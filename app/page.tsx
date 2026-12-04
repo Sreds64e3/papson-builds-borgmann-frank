@@ -654,11 +654,11 @@ export default function Home() {
 
               <div className="mt-8">
                 <a
-                  href="mailto:oyinlolaafolabi10@gmail.com"
+                  href="mailto:papsondevfix@gmail.com"
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-brass px-6 py-3 text-sm font-medium text-ink transition-colors hover:bg-[#d4b88d]"
                 >
                   <Mail className="h-4 w-4" aria-hidden="true" />
-                  oyinlolaafolabi10@gmail.com
+                  papsondevfix@gmail.com
                 </a>
               </div>
             </div>
